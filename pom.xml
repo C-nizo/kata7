@@ -1,0 +1,13 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>software.ulpgc.katas</groupId>
+    <artifactId>kata7</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>applications/divisors-service</module>
+        <module>applications/divisors-client</module>
+    </modules>
+</project>

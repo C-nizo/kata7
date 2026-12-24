@@ -4,11 +4,11 @@
     <parent>
         <groupId>software.ulpgc.katas</groupId>
         <artifactId>kata7</artifactId>
-        <version>1.1</version>
+        <version>1.2</version>
         <relativePath>../../pom.xml</relativePath>
     </parent>
     <artifactId>divisors-service</artifactId>
-    <version>1.1</version>
+    <version>1.2</version>
 
     <dependencies>
         <dependency>
